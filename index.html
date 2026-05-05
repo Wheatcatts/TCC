@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlântico Palace - Hotel de Luxo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="cabecalho-principal" id="cabecalho">
+        <div class="container-header">
+            <div class="logo-area">
+                <h1 class="logo">atlântico<span>palace</span></h1>
+                <span class="tagline">hotel · desde 2018</span>
+            </div>
+            <div class="acoes-header">
+                <button id="btnAbrirLogin" class="btn-login-header">Entrar / Cadastrar</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- TELA INICIAL (antes do login) -->
+    <main id="telaInicial" class="tela-inicial">
+        <section class="hero-section-principal">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <div class="hero-badge">⭐⭐⭐⭐⭐ · HOTEL 5 ESTRELAS</div>
+                <h1>Atlântico Palace</h1>
+                <p class="hero-subtitulo">Onde o conforto encontra o mar · Excelência em hospitalidade</p>
+                
+                <div class="hero-estatisticas-principal">
+                    <div class="estatistica-card">
+                        <span class="estatistica-numero">2.000+</span>
+                        <span class="estatistica-label">hóspedes por ano</span>
+                    </div>
+                    <div class="estatistica-card">
+                        <span class="estatistica-numero">4.9</span>
+                        <span class="estatistica-label">nota média</span>
+                    </div>
+                    <div class="estatistica-card">
+                        <span class="estatistica-numero">2018</span>
+                        <span class="estatistica-label">ano de fundação</span>
+                    </div>
+                    <div class="estatistica-card">
+                        <span class="estatistica-numero">40+</span>
+                        <span class="estatistica-label">suítes de luxo</span>
+                    </div>
+                </div>
+
+                <button id="btnIniciarReserva" class="btn-reserva-principal">📅 Fazer reserva</button>
+            </div>
+        </section>
+
+        <section class="instalacoes-section">
+            <div class="container">
+                <h2 class="titulo-secao">🏨 Nossas instalações</h2>
+                <div class="instalacoes-grid">
+                    <div class="instalacao-card">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=90" alt="Suíte de luxo">
+                        <div class="instalacao-info">
+                            <h3>40+ Suítes de luxo</h3>
+                            <p>Todas com varanda privativa e vista para o mar</p>
+                        </div>
+                    </div>
+                    <div class="instalacao-card">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=90" alt="Restaurante">
+                        <div class="instalacao-info">
+                            <h3>1 Área de refeição</h3>
+                            <p>Restaurante com gastronomia internacional e regional</p>
+                        </div>
+                    </div>
+                    <div class="instalacao-card">
+                        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600&q=90" alt="Spa">
+                        <div class="instalacao-info">
+                            <h3>Spa & bem-estar</h3>
+                            <p>Espaço dedicado ao seu relaxamento</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="avaliacoes-destaque">
+            <div class="container">
+                <h2 class="titulo-secao">⭐ O que nossos hóspedes dizem</h2>
+                <div class="avaliacoes-resumo-principal">
+                    <div class="nota-geral">
+                        <span class="nota-grande">4.9</span>
+                        <span class="nota-max">/5.0</span>
+                        <div class="estrelas-grandes">⭐⭐⭐⭐⭐</div>
+                        <p>Baseado em 847 avaliações reais</p>
+                    </div>
+                </div>
+                <div class="avaliacoes-destaque-grid">
+                    <div class="avaliacao-destaque-card">
+                        <div class="avaliacao-header">
+                            <span class="avaliador">Maria S.</span>
+                            <span class="avaliacao-data">Mar 2026</span>
+                        </div>
+                        <div class="avaliacao-estrelas">⭐⭐⭐⭐⭐</div>
+                        <p>"Simplesmente perfeito! A vista do quarto é deslumbrante, café da manhã maravilhoso e equipe muito atenciosa."</p>
+                    </div>
+                    <div class="avaliacao-destaque-card">
+                        <div class="avaliacao-header">
+                            <span class="avaliador">João P.</span>
+                            <span class="avaliacao-data">Fev 2026</span>
+                        </div>
+                        <div class="avaliacao-estrelas">⭐⭐⭐⭐⭐</div>
+                        <p>"Hotel excepcional! Estrutura impecável, quartos confortáveis e localização privilegiada. Voltaremos com certeza!"</p>
+                    </div>
+                    <div class="avaliacao-destaque-card">
+                        <div class="avaliacao-header">
+                            <span class="avaliador">Ana C.</span>
+                            <span class="avaliacao-data">Jan 2026</span>
+                        </div>
+                        <div class="avaliacao-estrelas">⭐⭐⭐⭐⭐</div>
+                        <p>"Ótimo hotel, tudo muito limpo e organizado. O atendimento é excelente!"</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="servicos-destaque">
+            <div class="container">
+                <h2 class="titulo-secao">🛎️ Serviços inclusos na sua estadia</h2>
+                <div class="servicos-grid" id="gridServicosIniciais"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ÁREA DE LOGIN/CADASTRO -->
+    <div id="areaLogin" class="area-login oculto">
+        <div class="overlay-login" id="fecharLogin"></div>
+        <div class="painel-login">
+            <button class="btn-fechar-login" id="fecharLoginBtn">&times;</button>
+            <div class="painel-duplo-login">
+                <div class="coluna-esquerda-login">
+                    <h2>Bem-vindo de volta</h2>
+                    <p>Acesse sua conta para ver ofertas exclusivas e gerenciar suas reservas.</p>
+                    <div class="icones-login">
+                        <span>🌊</span> <span>🍸</span> <span>⭐</span>
+                    </div>
+                </div>
+                <div class="coluna-direita-login">
+                    <div class="botoes-tabs-login">
+                        <button class="tab-btn-login ativo" id="btnLoginTab">🔐 Entrar</button>
+                        <button class="tab-btn-login" id="btnCadastroTab">📝 Cadastrar</button>
+                        <button class="tab-btn-login" id="btnEsqueciSenhaTab">🔑 Ajuda</button>
+                    </div>
+                    <div id="formLogin" class="form-login-container">
+                        <form id="loginForm">
+                            <h3>Acesse sua conta</h3>
+                            <div class="grupo-campo-login">
+                                <label for="loginEmailOuTelefone">E-mail ou telefone</label>
+                                <input type="text" id="loginEmailOuTelefone" placeholder="seu@email.com ou (11) 99999-9999" required>
+                            </div>
+                            <div class="grupo-campo-login">
+                                <label for="loginSenha">Senha</label>
+                                <input type="password" id="loginSenha" placeholder="Sua senha" required>
+                            </div>
+                            <button type="submit" class="btn-acao-login">Entrar</button>
+                            <div class="links-login">
+                                <a href="#" id="linkEsqueciSenha">Esqueci minha senha</a>
+                            </div>
+                        </form>
+                    </div>
+                    <div id="formCadastro" class="form-login-container oculto">
+                        <form id="cadastroForm">
+                            <h3>Crie sua conta</h3>
+                            <div class="grid-form-login">
+                                <input type="email" id="cadEmail" placeholder="E-mail" required>
+                                <input type="text" id="cadTelefone" placeholder="Telefone" required>
+                                <input type="text" id="cadCpf" placeholder="CPF" required>
+                                <select id="cadGenero" required>
+                                    <option value="" disabled selected>Gênero</option>
+                                    <option value="Feminino">Feminino</option>
+                                    <option value="Masculino">Masculino</option>
+                                    <option value="Não binário">Não binário</option>
+                                    <option value="Prefiro não informar">Prefiro não informar</option>
+                                </select>
+                                <input type="text" id="cadNomeCompleto" placeholder="Nome completo" required>
+                                <input type="date" id="cadDataNasc" placeholder="Data de nascimento" required>
+                                <input type="text" id="cadPrefNome" placeholder="Como prefere ser chamado" required>
+                                <input type="text" id="cadEnderecoRua" placeholder="Rua" required>
+                                <input type="text" id="cadEnderecoNumero" placeholder="Número" required>
+                                <input type="text" id="cadEnderecoComplemento" placeholder="Complemento">
+                                <input type="text" id="cadBairro" placeholder="Bairro" required>
+                                <input type="text" id="cadCidade" placeholder="Cidade" required>
+                                <select id="cadEstado" required>
+                                    <option value="" disabled selected>Estado</option>
+                                    <option value="AC">Acre</option>
+                                    <option value="AL">Alagoas</option>
+                                    <option value="AP">Amapá</option>
+                                    <option value="AM">Amazonas</option>
+                                    <option value="BA">Bahia</option>
+                                    <option value="CE">Ceará</option>
+                                    <option value="DF">Distrito Federal</option>
+                                    <option value="ES">Espírito Santo</option>
+                                    <option value="GO">Goiás</option>
+                                    <option value="MA">Maranhão</option>
+                                    <option value="MT">Mato Grosso</option>
+                                    <option value="MS">Mato Grosso do Sul</option>
+                                    <option value="MG">Minas Gerais</option>
+                                    <option value="PA">Pará</option>
+                                    <option value="PB">Paraíba</option>
+                                    <option value="PR">Paraná</option>
+                                    <option value="PE">Pernambuco</option>
+                                    <option value="PI">Piauí</option>
+                                    <option value="RJ">Rio de Janeiro</option>
+                                    <option value="RN">Rio Grande do Norte</option>
+                                    <option value="RS">Rio Grande do Sul</option>
+                                    <option value="RO">Rondônia</option>
+                                    <option value="RR">Roraima</option>
+                                    <option value="SC">Santa Catarina</option>
+                                    <option value="SP">São Paulo</option>
+                                    <option value="SE">Sergipe</option>
+                                    <option value="TO">Tocantins</option>
+                                </select>
+                                <input type="password" id="cadSenha" placeholder="Senha (min. 6)" required>
+                            </div>
+                            
+                            <div class="termos-uso">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="aceitoTermos" required>
+                                    <span class="checkmark"></span>
+                                    <span class="termos-texto">Eu li e aceito os <a href="#" id="abrirTermosModal">Termos de Uso</a> e a <a href="#" id="abrirPrivacidadeModal">Política de Privacidade</a></span>
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="btn-acao-login" id="btnCadastrar">Cadastrar</button>
+                            <div class="links-login">
+                                <a href="#" id="mudarParaLogin">Já tenho conta</a>
+                            </div>
+                        </form>
+                    </div>
+                    <div id="formEsqueciSenha" class="form-login-container oculto">
+                        <form id="esqueciSenhaForm">
+                            <h3>Recuperar acesso</h3>
+                            <p>Informe seu e-mail ou telefone cadastrado.</p>
+                            <div class="grupo-campo-login">
+                                <input type="text" id="recuperacaoEmailOuTelefone" placeholder="E-mail ou telefone" required>
+                            </div>
+                            <button type="submit" class="btn-acao-login">Enviar instruções</button>
+                            <div class="links-login">
+                                <a href="#" id="voltarParaLogin">Voltar ao login</a>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL (APÓS LOGIN) -->
+    <main id="conteudoPrincipal" class="conteudo-principal oculto">
+        <div class="boas-vindas-usuario">
+            <p>👋 Olá, <span id="userNameDisplay">Usuário</span>! <button id="btnLogout" class="btn-logout">Sair</button></p>
+            <div class="icones-flutuantes">
+                <div class="reservas-icon" id="reservasIcon" title="Minhas reservas">
+                    📋 <span id="reservasQuantidade">0</span>
+                </div>
+                <div class="carrinho-icon" id="carrinhoIcon" title="Meu carrinho">
+                    🛒 <span id="carrinhoQuantidade">0</span>
+                </div>
+            </div>
+        </div>
+
+        <section class="hero-section">
+            <div class="container-hero">
+                <div class="hero-badge">⭐⭐⭐⭐⭐ · HOTEL 5 ESTRELAS</div>
+                <h2>Atlântico Palace</h2>
+                <p class="hero-subtitulo">Excelência em hospitalidade no litoral brasileiro</p>
+                <div class="hero-estatisticas">
+                    <div class="estatistica-item">
+                        <span class="estatistica-numero">2.000+</span>
+                        <span class="estatistica-label">hóspedes por ano</span>
+                    </div>
+                    <div class="estatistica-item">
+                        <span class="estatistica-numero">4.9</span>
+                        <span class="estatistica-label">nota média</span>
+                    </div>
+                    <div class="estatistica-item">
+                        <span class="estatistica-numero">2018</span>
+                        <span class="estatistica-label">ano de fundação</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao-quartos">
+            <div class="container">
+                <h3 class="titulo-secao">🏨 Nossas suítes e acomodações</h3>
+                <div class="seletor-datas">
+                    <div class="campo-data">
+                        <label>Check-in</label>
+                        <input type="date" id="checkinDate" class="input-data" min="">
+                    </div>
+                    <div class="campo-data">
+                        <label>Check-out</label>
+                        <input type="date" id="checkoutDate" class="input-data">
+                    </div>
+                    <button id="calcularDatas" class="btn-calcular">Verificar disponibilidade</button>
+                </div>
+                <div class="quartos-grid" id="gridQuartos"></div>
+            </div>
+        </section>
+
+        <section class="secao-servicos">
+            <div class="container">
+                <h3 class="titulo-secao">🛎️ Serviços inclusos na sua estadia</h3>
+                <div class="servicos-grid" id="gridServicos"></div>
+            </div>
+        </section>
+
+        <section class="secao-avaliacoes">
+            <div class="container">
+                <h3 class="titulo-secao">⭐ O que nossos hóspedes dizem</h3>
+                <div class="avaliacoes-resumo">
+                    <span class="nota-media">4.9</span>
+                    <span class="nota-max">/5.0</span>
+                    <span class="quantidade" id="quantidadeAvaliacoes">(9 avaliações reais)</span>
+                </div>
+                <div class="form-avaliacao">
+                    <h4>Deixe sua avaliação</h4>
+                    <div class="estrelas-input" id="estrelasInput">
+                        <span class="estrela" data-valor="1">☆</span>
+                        <span class="estrela" data-valor="2">☆</span>
+                        <span class="estrela" data-valor="3">☆</span>
+                        <span class="estrela" data-valor="4">☆</span>
+                        <span class="estrela" data-valor="5">☆</span>
+                    </div>
+                    <textarea id="comentarioInput" placeholder="Escreva seu comentário..." rows="3"></textarea>
+                    <button id="btnEnviarAvaliacao" class="btn-enviar-avaliacao">Enviar avaliação</button>
+                </div>
+                <div class="avaliacoes-lista" id="listaAvaliacoes"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- MODAIS -->
+    <div id="modalCarrinho" class="modal oculto">
+        <div class="modal-conteudo">
+            <span class="modal-fechar" id="fecharCarrinho">&times;</span>
+            <h2>🛒 Sua reserva</h2>
+            <div id="carrinhoConteudo" class="carrinho-conteudo"></div>
+            <div class="carrinho-total" id="carrinhoTotal"></div>
+            <button class="btn-finalizar" id="btnIrParaPagamento">Finalizar compra</button>
+        </div>
+    </div>
+
+    <div id="modalReservas" class="modal oculto">
+        <div class="modal-conteudo">
+            <span class="modal-fechar" id="fecharReservas">&times;</span>
+            <h2>📋 Minhas reservas</h2>
+            <div id="reservasConteudo" class="reservas-conteudo"></div>
+        </div>
+    </div>
+
+    <div id="modalPagamento" class="modal oculto">
+        <div class="modal-conteudo">
+            <span class="modal-fechar" id="fecharPagamento">&times;</span>
+            <h2>💳 Formas de pagamento</h2>
+            <div id="pagamentoConteudo" class="pagamento-conteudo">
+                <div class="resumo-pagamento" id="resumoPagamento"></div>
+                <div class="opcoes-pagamento">
+                    <h3>Escolha a forma de pagamento:</h3>
+                    <div class="pagamento-opcao" onclick="selecionarPagamento('credito')">
+                        <input type="radio" name="pagamento" id="credito" value="credito">
+                        <label for="credito"><span class="pagamento-icone">💳</span><span class="pagamento-nome">Cartão de Crédito</span><span class="pagamento-parcelas">até 12x sem juros</span></label>
+                    </div>
+                    <div class="pagamento-opcao" onclick="selecionarPagamento('debito')">
+                        <input type="radio" name="pagamento" id="debito" value="debito">
+                        <label for="debito"><span class="pagamento-icone">💳</span><span class="pagamento-nome">Cartão de Débito</span><span class="pagamento-parcelas">à vista</span></label>
+                    </div>
+                    <div class="pagamento-opcao" onclick="selecionarPagamento('pix')">
+                        <input type="radio" name="pagamento" id="pix" value="pix">
+                        <label for="pix"><span class="pagamento-icone">📱</span><span class="pagamento-nome">PIX</span><span class="pagamento-parcelas">5% de desconto</span></label>
+                    </div>
+                    <div class="pagamento-opcao" onclick="selecionarPagamento('boleto')">
+                        <input type="radio" name="pagamento" id="boleto" value="boleto">
+                        <label for="boleto"><span class="pagamento-icone">📄</span><span class="pagamento-nome">Boleto Bancário</span><span class="pagamento-parcelas">à vista</span></label>
+                    </div>
+                    <div class="pagamento-info" id="infoPagamento"></div>
+                    <button class="btn-confirmar-pagamento" id="btnConfirmarPagamento" disabled>Confirmar pagamento</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modalConfirmacao" class="modal oculto">
+        <div class="modal-conteudo modal-sucesso">
+            <span class="modal-fechar" id="fecharConfirmacao">&times;</span>
+            <div class="sucesso-conteudo">
+                <div class="sucesso-icone">✅</div>
+                <h2>Pagamento confirmado!</h2>
+                <p>Sua reserva foi realizada com sucesso.</p>
+                <p class="sucesso-detalhe" id="confirmacaoDetalhe"></p>
+                <button class="btn-finalizar" id="btnFecharConfirmacao">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="modalDetalhes" class="modal oculto">
+        <div class="modal-conteudo"><span class="modal-fechar" id="fecharDetalhes">&times;</span><div id="modalDetalhesConteudo"></div></div>
+    </div>
+
+    <div id="modalTermos" class="modal oculto">
+        <div class="modal-conteudo"><span class="modal-fechar" id="fecharTermosModal">&times;</span><h2>📋 Termos de Uso</h2><div class="termos-conteudo"><p>Bem-vindo ao Hotel Atlântico Palace...</p></div><button class="btn-acao-login" onclick="fecharModal('modalTermos')">Entendi</button></div>
+    </div>
+
+    <div id="modalPrivacidade" class="modal oculto">
+        <div class="modal-conteudo"><span class="modal-fechar" id="fecharPrivacidadeModal">&times;</span><h2>🔒 Política de Privacidade</h2><div class="termos-conteudo"><p>No Hotel Atlântico Palace, valorizamos sua privacidade...</p></div><button class="btn-acao-login" onclick="fecharModal('modalPrivacidade')">Entendi</button></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
